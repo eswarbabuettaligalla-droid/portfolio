@@ -50,9 +50,13 @@ function App() {
         <About />
         <Skills />
         <Projects />
-        <Education />
-        <Achievements />
-        <Contact showToast={showToast} />
+  <Education />
+  <Achievements />
+  <Reflections />
+  <Samples />
+  <Extracurricular />
+  <References />
+  <Contact showToast={showToast} />
         {toast && <Toast message={toast.message} type={toast.type} onClose={() => setToast(null)} />}
       </div>
     );

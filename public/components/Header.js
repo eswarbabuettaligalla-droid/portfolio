@@ -7,6 +7,10 @@ function Header() {
       { id: 'projects', label: 'Projects' },
       { id: 'education', label: 'Education' },
       { id: 'achievements', label: 'Achievements' },
+      { id: 'reflections', label: 'Reflections' },
+      { id: 'samples', label: 'Samples' },
+      { id: 'extracurricular', label: 'Activities' },
+      { id: 'references', label: 'Resume & References' },
       { id: 'contact', label: 'Contact' }
     ];
 
@@ -21,27 +25,16 @@ function Header() {
 
     return (
   <header className="fixed top-0 w-full bg-[rgba(2,6,23,0.75)] backdrop-blur-sm z-50 border-b border-[var(--border-color)]" data-name="header" data-file="components/Header.js">
-        <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-          <div className="flex items-center space-x-4">
-            <div className="w-14 h-14 rounded-full overflow-hidden">
-              <img 
-                src="https://app.trickle.so/storage/public/images/usr_1504cb5cf8000001/20739096-a390-4cef-bfeb-1df4a203bb41.jpeg" 
-                alt="Eswar Babu" 
-                className="w-full h-full object-cover"
-              />
-            </div>
-            <div>
-              <h1 className="text-lg md:text-2xl font-bold text-white text-center">Eswar Babu Ettaligalla</h1>
-            </div>
-          </div>
+        <div className="max-w-6xl mx-auto px-4 py-2 flex items-center justify-between" style={{minHeight: '66px'}}>
+          
 
-          <div className="flex items-center space-x-4">
-            <div className="flex items-center space-x-3">
+          <div className="flex items-center space-x-4 justify-center w-full">
+
+            <div className="flex items-center space-x-2 whitespace-nowrap overflow-hidden">
               {sections.map(s => (
-                <button key={s.id} onClick={() => scrollToSection(s.id)} className="px-3 py-2 text-md rounded-md hover:bg-gray-700 text-white transition-colors">{s.label}</button>
+                <button key={s.id} onClick={() => scrollToSection(s.id)} className="px-2 py-1 text-sm rounded-md hover:bg-gray-700 text-white transition-colors truncate">{s.label}</button>
               ))}
             </div>
-
             <div className="hidden md:flex items-center space-x-3">
               <a href="mailto:eswarbabuettaligalla@gmail.com" className="flex items-center space-x-1 text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors">
                 <div className="icon-mail text-lg"></div>
